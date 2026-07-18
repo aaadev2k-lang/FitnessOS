@@ -16,9 +16,8 @@ jobs:
       - name: Build with Buildozer
         uses: Digreatbrian/buildozer-action@v2
         with:
-          workdir: .
-          buildozer_version: stable
-          command: buildozer android debug
+          work-dir: .
+          buildozer-cmd: buildozer android debug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
